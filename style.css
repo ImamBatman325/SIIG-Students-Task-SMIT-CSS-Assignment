@@ -1,0 +1,259 @@
+/* Initial */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+}
+
+
+/* Header and nav bar */
+
+header {
+    background: linear-gradient(90deg, #4b6cb7 0%, #182848 100%);
+    color: white;
+    padding: 10px 10px 10px 10px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    box-shadow: 1px 2px 3px rgba(0, 0, 0, 0.1);
+}
+
+header:hover {
+    box-shadow: 4px 4px 4px rgba(0, 0, 0, 0.2);
+}
+
+nav {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    z-index: 10;
+}
+
+
+/* SMIT logo */
+
+.logo {
+    height: 50px;
+    width: 50px;
+    margin: 10px 10px 10px 10px;
+    border-radius: 100%;
+}
+
+nav .nav-links {
+    color: white;
+    text-decoration: none;
+    padding: 10px 10px 10px 10px;
+    border-radius: 50px;
+}
+
+.nav-links-container {
+    display: flex;
+    gap: 100px;
+    align-items: center;
+}
+
+nav .nav-links:hover {
+    background: rgba(255, 255, 255, 0.2);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    border-radius: 50px;
+    transform: translateY(-2px);
+}
+
+
+/* services dropdown */
+
+.services-dropdown {
+    display: none;
+    position: absolute;
+    box-shadow: 3px 4px 2px rgba(0, 0, 0, 0.2);
+    color: black;
+    background: #f8f9fa;
+    padding: 10px;
+    border-radius: 4px;
+    margin-top: 12px;
+}
+
+.services-dropdown li a {
+    color: black;
+    text-decoration: none;
+}
+
+.services-dropdown li:hover {
+    background: rgba(105, 158, 255, 0.1);
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.services-dropdown li {
+    list-style-type: none;
+    margin-bottom: 6px;
+    padding: 8px 12px;
+}
+
+.services-dropdown li:last-child {
+    margin-bottom: 0;
+    /* so that the last item in the dropdown does not have an extra margin in bottom */
+}
+
+.services:hover .services-dropdown {
+    display: block;
+    /* the services dropdown becomes visbile if we hover at the services box */
+}
+
+
+/* section boxes */
+
+section {
+    margin: 30px;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    border-radius: 10px;
+    background: #f8f9fa;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    z-index: 1;
+}
+
+section:hover {
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.3);
+    transform: translateY(-3px);
+}
+
+section:hover nav {
+    position: fixed;
+    z-index: 10;
+    /*because the nav bar was getting blocked by section boxes when they moved up*/
+}
+
+.sec1,
+.sec3 {
+    flex-direction: row;
+}
+
+.sec2,
+.sec4 {
+    flex-direction: row-reverse;
+}
+
+.student-image {
+    max-width: 300px;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    flex-shrink: 0;
+}
+
+
+/* the text in section boxes apart from headings */
+
+.section-text {
+    font-size: 1.2em;
+}
+
+
+/* table */
+
+
+/* Table container*/
+
+.task-table {
+    background: #f8f9fa;
+    border-radius: 10px;
+    padding: 25px;
+    margin-bottom: 80px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0 auto;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+table thead {
+    background: linear-gradient(90deg, #4b6cb7 0%, #182848 100%);
+    color: white;
+}
+
+table th {
+    padding: 16px;
+    text-align: center;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+table td {
+    padding: 14px;
+    text-align: center;
+    border: 1px solid #e1e1e1;
+}
+
+.highlighted-row {
+    background: rgba(76, 130, 151, 0.1)
+}
+
+table:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2)
+}
+
+tr:hover {
+    background: rgba(105, 158, 255, 0.1);
+}
+
+
+/* button */
+
+.button-back-to-top {
+    position: fixed;
+    display: flex;
+    bottom: 60px;
+    right: 20px;
+    align-items: flex-end;
+    justify-content: flex-end;
+}
+
+.button-back-to-top button {
+    background: rgba(0, 0, 0, 0.7);
+    border: none;
+    border-radius: 100%;
+    width: 50px;
+    height: 50px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.button-back-to-top svg {
+    width: 24px;
+    height: 24px;
+    fill: white;
+}
+
+
+/* footer */
+
+footer {
+    background: linear-gradient(90deg, #4b6cb7 0%, #182848 100%);
+    color: white;
+    padding: 15px;
+    bottom: 0px;
+    width: 100%;
+    position: fixed;
+    text-align: center;
+    margin-top: 20px;
+    z-index: 10;
+}
